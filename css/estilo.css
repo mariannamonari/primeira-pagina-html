@@ -1,0 +1,22 @@
+img {
+    width: 30px;
+    height: 30;
+}
+table{
+    border: 1px solid;
+    border-collapse:collapse;
+    width: 75%;
+}
+th{
+    border-bottom: 1 px solid;
+    background-color:aqua;
+    color:black;
+}
+
+tr:hover{
+    background-color: beige;
+    color:blueviolet;
+}
+td:nth-child(n+3):nth-child(-n+11){
+    text-align: center;
+}
